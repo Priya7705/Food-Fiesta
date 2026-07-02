@@ -1,0 +1,22 @@
+.about{
+    padding:60px;
+    text-align:center;
+    background:#fafafa;
+    min-height:100vh;
+}
+
+.about h1{
+    color:#ff6b35;
+    margin-bottom:30px;
+}
+
+.about p{
+    font-size:20px;
+    margin:20px auto;
+    width:70%;
+    line-height:1.7;
+}
+
+.about h3{
+    margin-top:20px;
+}
